@@ -1,38 +1,106 @@
-.App {
-  text-align: center;
+/* page background */
+
+body{
+  background:#0f1720;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* form container */
+
+form{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  margin:30px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* input styling */
+
+form input{
+  padding:10px;
+  width:200px;
+  border-radius:4px;
+  border:none;
+  outline:none;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* add button */
+
+form button{
+  padding:10px 18px;
+  background:#1abc9c;
+  border:none;
+  color:white;
+  border-radius:4px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+form button:hover{
+  background:#16a085;
+}
+
+/* grid layout */
+
+.post-container{
+  width:90%;
+  margin:auto;
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap:25px;
+}
+
+/* card */
+
+.card{
+  background:#1c2b36;
+  padding:20px;
+  border-radius:6px;
+  border-left:4px solid #2ecc71;
+}
+
+/* title */
+
+.card h3{
+  font-size:20px;
+  margin-bottom:10px;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* body text */
+
+.card p{
+  font-size:14px;
+  color:#cfd8dc;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* button group */
+
+.btn-group{
+  margin-top:15px;
+}
+
+/* edit button */
+
+.edit{
+  background:#2ecc71;
+  border:none;
+  padding:6px 14px;
+  margin-right:10px;
+  color:white;
+  cursor:pointer;
+  border-radius:3px;
+}
+
+/* delete button */
+
+.delete{
+  background:#e74c3c;
+  border:none;
+  padding:6px 14px;
+  color:white;
+  cursor:pointer;
+  border-radius:3px;
 }
